@@ -1,0 +1,23 @@
+[
+  {
+    "id": "101",
+    "name": "PlayStation 5",
+    "controllers": 2,
+    "description": "Latest Sony gaming console",
+    "pricePerDay": 1000
+  },
+  {
+    "id": "102",
+    "name": "Xbox Series X",
+    "controllers": 2,
+    "description": "Microsoft's powerful gaming console",
+    "pricePerDay": 1200
+  },
+  {
+    "id": "103",
+    "name": "Nintendo Switch",
+    "controllers": 2,
+    "description": "Portable gaming console by Nintendo",
+    "pricePerDay": 800
+  }
+]
