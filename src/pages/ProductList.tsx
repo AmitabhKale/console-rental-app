@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import products from "../data/console.json"
 
 
@@ -10,8 +11,9 @@ const ProductList = () => {
                     <p className="card-text">{product.description}</p>
                     <p className="card-text">Controllers: {product.controllers}</p>
                     <p className="card-text">Price per day: Rs. {product.pricePerDay}</p>
-
+                    <Link to="/1">
                     <button className="btn btn-warning">Rent Now</button>
+                    </Link>
                 </div>
             </div>
         </div>

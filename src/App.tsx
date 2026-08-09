@@ -1,15 +1,29 @@
+import { Route, Routes } from "react-router-dom"
 import "bootstrap/dist/css/bootstrap.min.css"
 import Header from './components/Header'
-import ProductList from "./components/ProductList"
-import UserList from "./components/UserList"
+import ProductList from "./pages/ProductList"
+import UserList from "./pages/UserList"
+import Admin from "./pages/Admin"
+import Footer from "./components/Footer"
+import { useState } from "react"
+import RentalInfo from "./pages/RentalInfo"
 
 const App = () => {
+  const brandName = "Console Rental"
+  const [brand, setBrand] = useState(brandName)
+
   return (
     <div>
-      <Header brandName="Console Rental" />
-      <ProductList />
-
-      <UserList />
+      <Header brandName={brand} />
+      <div className="app">
+      <Routes>
+        <Route path="/" element={<ProductList />} />
+        <Route path="/:id" element={<RentalInfo />} />
+        <Route path="/users" element={<UserList />} />
+        <Route path="/admin" element={<Admin brand={brand} setBrand={setBrand} />} />
+      </Routes>
+      </div>
+      <Footer brandName={brand} />
     </div>
   )
 }
