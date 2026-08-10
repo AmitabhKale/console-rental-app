@@ -7,6 +7,7 @@ import Admin from "./pages/Admin"
 import Footer from "./components/Footer"
 import { useState } from "react"
 import RentalInfo from "./pages/RentalInfo"
+import UserAddress from "./pages/UserAddress"
 
 const App = () => {
   const brandName = "Console Rental"
@@ -20,6 +21,7 @@ const App = () => {
         <Route path="/" element={<ProductList />} />
         <Route path="/:id" element={<RentalInfo />} />
         <Route path="/users" element={<UserList />} />
+        <Route path="/address" element={<UserAddress />} />
         <Route path="/admin" element={<Admin brand={brand} setBrand={setBrand} />} />
       </Routes>
       </div>

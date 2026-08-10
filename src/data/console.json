@@ -19,5 +19,26 @@
     "controllers": 2,
     "description": "Portable gaming console by Nintendo",
     "pricePerDay": 800
+  },
+  {
+    "id": "104",
+    "name": "PlayStation 4",
+    "controllers": 2,
+    "description": "Previous generation Sony gaming console",
+    "pricePerDay": 700
+  },
+  {
+    "id": "105",
+    "name": "Xbox One",
+    "controllers": 2,
+    "description": "Previous generation Microsoft gaming console",
+    "pricePerDay": 750
+  },
+  {
+    "id": "106",
+    "name": "Nintendo Wii U",
+    "controllers": 2,
+    "description": "Previous generation Nintendo gaming console",
+    "pricePerDay": 600
   }
 ]
